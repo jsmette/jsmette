@@ -366,7 +366,7 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=jsmette&layo
 
 <div align="center">
  <progressstart> 
-⏳ Year progress { ███████████████████████████▁▁▁ } 93.21 %
+⏳ Year progress { ████████████████████████████▁▁ } 93.36 %
 <progressend>
 </div>
 
